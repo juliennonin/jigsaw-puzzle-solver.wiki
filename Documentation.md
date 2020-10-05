@@ -1,1 +1,0 @@
-Tutorial sandbox of jigsaw-puzzle-solver are available: https://colab.research.google.com/github/JulienNonin/jigsaw-puzzle-solver/blob/master/sandbox.ipynb
